@@ -1,19 +1,19 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "notes": "## What changed\nSee the commit history for details.",
-  "pub_date": "2026-06-23T23:57:11.518Z",
+  "pub_date": "2026-10-01T21:46:01.766Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQVRKMGdyRFBROVY1TkxFRzBObE5hSTlvZUdQbkgwRmFoaTUvRE9BTVFzb3FOUTFzaEFuOFZDVkRTQ3FWdlJSejJZWEZTaGVCc0VvNjBVWFFkUFpJTWdaT1VkK0J1U2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgyMjU5MDE5CWZpbGU6Tm90ZXBhZCBPbWVnYV8xLjUuMF94NjRfZW4tVVMubXNpCnNkUm4wUExIYW43MWxDditwaUdzaXJXMDBmcWtjM0oxSnU3VFRmYjZaTHZyVDhidFR4VUlpakRKT2ptVU1EUUVJWUF0NTJaSnBmb3VSMFNreGhWbUFnPT0K",
-      "url": "https://github.com/theyoshix/notepad-omega-releases/releases/download/v1.5.0/Notepad.Omega_1.5.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQVRKMGdyRFBROVRERCtJeEVRNDQxOEN0YU5DaFNJMlMwcDRMVk5aMHA0Zi93SHlmcmtoVlY3eXhJcE5kbDdmTU5yWExrY0lGMGw4QTBaTFhHS2NIQzkrN0V5MUQvSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODkxMTUyCWZpbGU6Tm90ZXBhZCBPbWVnYV8xLjUuMV94NjRfZW4tVVMubXNpCi9qMFV5SkZzaDRtOXNhZ1orY2tIeFpFR3BDL0ZQcWw3Zjk3UGFlSHlFRWRuTGVRZkxsK3lyUGFTRi8vOEtQdlB0UEJFeEd2bk96TEJyYUcwL2hzU0NnPT0K",
+      "url": "https://github.com/theyoshix/notepad-omega-releases/releases/download/v1.5.1/Notepad.Omega_1.5.1_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQVRKMGdyRFBROVY1TkxFRzBObE5hSTlvZUdQbkgwRmFoaTUvRE9BTVFzb3FOUTFzaEFuOFZDVkRTQ3FWdlJSejJZWEZTaGVCc0VvNjBVWFFkUFpJTWdaT1VkK0J1U2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgyMjU5MDE5CWZpbGU6Tm90ZXBhZCBPbWVnYV8xLjUuMF94NjRfZW4tVVMubXNpCnNkUm4wUExIYW43MWxDditwaUdzaXJXMDBmcWtjM0oxSnU3VFRmYjZaTHZyVDhidFR4VUlpakRKT2ptVU1EUUVJWUF0NTJaSnBmb3VSMFNreGhWbUFnPT0K",
-      "url": "https://github.com/theyoshix/notepad-omega-releases/releases/download/v1.5.0/Notepad.Omega_1.5.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQVRKMGdyRFBROVRERCtJeEVRNDQxOEN0YU5DaFNJMlMwcDRMVk5aMHA0Zi93SHlmcmtoVlY3eXhJcE5kbDdmTU5yWExrY0lGMGw4QTBaTFhHS2NIQzkrN0V5MUQvSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODkxMTUyCWZpbGU6Tm90ZXBhZCBPbWVnYV8xLjUuMV94NjRfZW4tVVMubXNpCi9qMFV5SkZzaDRtOXNhZ1orY2tIeFpFR3BDL0ZQcWw3Zjk3UGFlSHlFRWRuTGVRZkxsK3lyUGFTRi8vOEtQdlB0UEJFeEd2bk96TEJyYUcwL2hzU0NnPT0K",
+      "url": "https://github.com/theyoshix/notepad-omega-releases/releases/download/v1.5.1/Notepad.Omega_1.5.1_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQVRKMGdyRFBROWZ1UHJjbjdyNVUzaGtmc1R5ZVZjODQ3YWJvZG5PQmo2N1hLcXBrMTN3c2dSbVBPRUdnWWZWOGxMQ0ZOeWYwbFIrRlJuWXd5ZGlnS0d4bnpQS2NzYndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgyMjU5MDE5CWZpbGU6Tm90ZXBhZCBPbWVnYV8xLjUuMF94NjQtc2V0dXAuZXhlCjBZTk5TMGdwQUcyZXJsSDlxUW84VGEzYm1jYWdmcGovRlh0UVJxL29pK211UTZYYWZWbktmL0hvWHFpTVo5TEtZTDZ6N1BZTXhEWXZ6Mmw1ZWJqL0RnPT0K",
-      "url": "https://github.com/theyoshix/notepad-omega-releases/releases/download/v1.5.0/Notepad.Omega_1.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQVRKMGdyRFBROVFzcjVIcFdGUTBVZXp5Z0tIditFd1d2ei9SZndTN0hyUG0zcXJ6WkFLZ3pROER5WTNKMEoxem1IcWQ5blFyRk5jZWNIR2JnRzNwd1dBNjRyUlpocHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODkxMTUyCWZpbGU6Tm90ZXBhZCBPbWVnYV8xLjUuMV94NjQtc2V0dXAuZXhlCjNOSW9yQkpobmhKYjBWd3o2dkd1c0RQM2IrMUxiQ09SQ0dVY0lXbkp5WkIwQlpVdC9veUs1TS9JUHlVaEZZWWdSaTMyaVB1UWpXb3VGQUY1UmZ2bER3PT0K",
+      "url": "https://github.com/theyoshix/notepad-omega-releases/releases/download/v1.5.1/Notepad.Omega_1.5.1_x64-setup.exe"
     }
   }
 }
