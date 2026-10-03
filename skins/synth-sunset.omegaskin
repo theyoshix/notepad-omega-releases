@@ -1,0 +1,69 @@
+{
+  "id": "synth-sunset",
+  "name": "Synth Sunset",
+  "author": "Notepad Omega",
+  "background": {
+    "animated": {
+      "renderer": "synthGrid",
+      "opacity": 1,
+      "params": {
+        "colors": [
+          "#ff7a3c",
+          "#ff3ca6"
+        ],
+        "bg": "#120513",
+        "speed": 0.8,
+        "density": 1,
+        "scanline": 0.25
+      }
+    },
+    "base": {
+      "type": "gradient",
+      "gradient": {
+        "angle": 180,
+        "stops": [
+          "#1a0620",
+          "#120513"
+        ]
+      }
+    }
+  },
+  "chrome": {
+    "accent": "#ff7a3c",
+    "border": "#a8336f",
+    "glow": 0.7,
+    "pulse": 0.8
+  },
+  "monaco": {
+    "editor.background": "#00000000",
+    "editorGutter.background": "#00000000",
+    "editor.foreground": "#ffe0d0",
+    "editorLineNumber.foreground": "#7f4a5c",
+    "editorLineNumber.activeForeground": "#ff7a3c",
+    "editor.lineHighlightBackground": "#ff7a3c14",
+    "editor.selectionBackground": "#ff7a3c44",
+    "editor.inactiveSelectionBackground": "#ff7a3c22",
+    "editorCursor.foreground": "#ff7a3c",
+    "editorIndentGuide.background1": "#ffe0d014",
+    "editorIndentGuide.activeBackground1": "#ff7a3c55",
+    "editorBracketMatch.background": "#ff7a3c22",
+    "editorBracketMatch.border": "#ff7a3c",
+    "editor.findMatchBackground": "#ff3ca655",
+    "editor.findMatchHighlightBackground": "#ff3ca633",
+    "editorWidget.background": "#120513ee",
+    "editorWidget.border": "#ff7a3c66",
+    "editorSuggestWidget.background": "#120513f2",
+    "editorSuggestWidget.border": "#ff7a3c66",
+    "editorSuggestWidget.selectedBackground": "#ff7a3c33",
+    "editorSuggestWidget.highlightForeground": "#ff7a3c",
+    "editorHoverWidget.background": "#120513f2",
+    "editorHoverWidget.border": "#ff3ca666",
+    "scrollbarSlider.background": "#ffe0d022",
+    "scrollbarSlider.hoverBackground": "#ffe0d044",
+    "scrollbarSlider.activeBackground": "#ff7a3c66",
+    "minimap.background": "#120513cc",
+    "minimapSlider.background": "#ffe0d022",
+    "focusBorder": "#ff7a3c",
+    "input.border": "#ff7a3c66"
+  }
+}

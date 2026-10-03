@@ -1,0 +1,64 @@
+{
+  "id": "northern-lights",
+  "name": "Northern Lights",
+  "author": "Notepad Omega",
+  "background": {
+    "animated": {
+      "renderer": "aurora",
+      "opacity": 1,
+      "params": {
+        "colors": [
+          "#3cf0a0",
+          "#7c5cff",
+          "#2bb6d9"
+        ],
+        "bg": "#03060c",
+        "speed": 0.6,
+        "density": 4,
+        "opacity": 0.55
+      }
+    },
+    "base": {
+      "type": "color",
+      "color": "#03060c"
+    }
+  },
+  "chrome": {
+    "accent": "#3cf0a0",
+    "border": "#2b6d73",
+    "glow": 0.5,
+    "pulse": 0.6
+  },
+  "monaco": {
+    "editor.background": "#00000000",
+    "editorGutter.background": "#00000000",
+    "editor.foreground": "#d5f7ea",
+    "editorLineNumber.foreground": "#3f6a62",
+    "editorLineNumber.activeForeground": "#3cf0a0",
+    "editor.lineHighlightBackground": "#3cf0a014",
+    "editor.selectionBackground": "#3cf0a044",
+    "editor.inactiveSelectionBackground": "#3cf0a022",
+    "editorCursor.foreground": "#3cf0a0",
+    "editorIndentGuide.background1": "#d5f7ea14",
+    "editorIndentGuide.activeBackground1": "#3cf0a055",
+    "editorBracketMatch.background": "#3cf0a022",
+    "editorBracketMatch.border": "#3cf0a0",
+    "editor.findMatchBackground": "#7c5cff55",
+    "editor.findMatchHighlightBackground": "#7c5cff33",
+    "editorWidget.background": "#03060cee",
+    "editorWidget.border": "#3cf0a066",
+    "editorSuggestWidget.background": "#03060cf2",
+    "editorSuggestWidget.border": "#3cf0a066",
+    "editorSuggestWidget.selectedBackground": "#3cf0a033",
+    "editorSuggestWidget.highlightForeground": "#3cf0a0",
+    "editorHoverWidget.background": "#03060cf2",
+    "editorHoverWidget.border": "#7c5cff66",
+    "scrollbarSlider.background": "#d5f7ea22",
+    "scrollbarSlider.hoverBackground": "#d5f7ea44",
+    "scrollbarSlider.activeBackground": "#3cf0a066",
+    "minimap.background": "#03060ccc",
+    "minimapSlider.background": "#d5f7ea22",
+    "focusBorder": "#3cf0a0",
+    "input.border": "#3cf0a066"
+  }
+}

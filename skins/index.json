@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-10-03",
+  "skins": [
+    {
+      "file": "northern-lights.omegaskin",
+      "id": "northern-lights",
+      "name": "Northern Lights",
+      "author": "Notepad Omega",
+      "description": "Slow green-violet aurora over a deep night sky.",
+      "accent": "#3cf0a0",
+      "accent2": "#7cf5c7"
+    },
+    {
+      "file": "synth-sunset.omegaskin",
+      "id": "synth-sunset",
+      "name": "Synth Sunset",
+      "author": "Notepad Omega",
+      "description": "Warm retro grid: orange horizon, magenta lines.",
+      "accent": "#ff7a3c",
+      "accent2": "#ffb347"
+    }
+  ]
+}
